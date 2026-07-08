@@ -1,0 +1,3 @@
+ControleGastos.API/** linguist-language=C# 
+ControleGastos.Web/src/** linguist-language=TypeScript 
+index.html linguist-vendored=true 
