@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\controlegastos.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:controlegastos.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\controlegastos.web\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:controlegastos.web\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\models\\totalpessoadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:models\\totalpessoadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\migrations\\20260707223631_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:migrations\\20260707223631_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\endpoints\\pessoaendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:endpoints\\pessoaendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\endpoints\\transacaoendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:endpoints\\transacaoendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\controlegastos.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:controlegastos.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\models\\transacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:models\\transacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|c:\\users\\guilh\\source\\repos\\projeto-gestao-gastos\\controlegastos.api\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F7AC607-4F28-E9AD-5F94-115A63AEE096}|ControleGastos.API.csproj|solutionrelative:models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.tsx",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\ControleGastos.Web\\src\\App.tsx",
+              "RelativeDocumentMoniker": "ControleGastos.Web\\src\\App.tsx",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\ControleGastos.Web\\src\\App.tsx",
+              "RelativeToolTip": "ControleGastos.Web\\src\\App.tsx",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAQwHEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-07-08T02:51:09.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TotalPessoaDto.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Models\\TotalPessoaDto.cs",
+              "RelativeDocumentMoniker": "Models\\TotalPessoaDto.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Models\\TotalPessoaDto.cs",
+              "RelativeToolTip": "Models\\TotalPessoaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:13:23.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControleGastos.API.http",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\ControleGastos.API.http",
+              "RelativeDocumentMoniker": "ControleGastos.API.http",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\ControleGastos.API.http",
+              "RelativeToolTip": "ControleGastos.API.http",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-07-07T22:40:48.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260707223631_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Migrations\\20260707223631_Inicial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260707223631_Inicial.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Migrations\\20260707223631_Inicial.cs",
+              "RelativeToolTip": "Migrations\\20260707223631_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T22:36:35.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T16:28:08.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PessoaEndPoints.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Endpoints\\PessoaEndPoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\PessoaEndPoints.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Endpoints\\PessoaEndPoints.cs",
+              "RelativeToolTip": "Endpoints\\PessoaEndPoints.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAADwv1EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T22:42:45.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransacaoEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Endpoints\\TransacaoEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\TransacaoEndpoints.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Endpoints\\TransacaoEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\TransacaoEndpoints.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwBkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T22:59:40.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ControleGastos.API.csproj",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\ControleGastos.API.csproj",
+              "RelativeDocumentMoniker": "ControleGastos.API.csproj",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\ControleGastos.API.csproj",
+              "RelativeToolTip": "ControleGastos.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-07T22:35:17.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwBAAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T20:55:16.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Transacao.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Models\\Transacao.cs",
+              "RelativeDocumentMoniker": "Models\\Transacao.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Models\\Transacao.cs",
+              "RelativeToolTip": "Models\\Transacao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T17:04:15.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Models\\Pessoa.cs",
+              "RelativeDocumentMoniker": "Models\\Pessoa.cs",
+              "ToolTip": "C:\\Users\\guilh\\source\\repos\\projeto-gestao-gastos\\ControleGastos.API\\Models\\Pessoa.cs",
+              "RelativeToolTip": "Models\\Pessoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T16:35:10.813Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "openapi": "3.1.1",
+  "info": {
+    "title": "ControleGastos.API | v1",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://localhost:7230"
+    },
+    {
+      "url": "http://localhost:5161"
+    }
+  ],
+  "paths": {
+    "/pessoas": {
+      "get": {
+        "tags": [
+          "ControleGastos.API"
+        ],
+        "description": "Lista todas as pessoas cadastradas no sistema.",
+        "operationId": "ListarPessoas",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ControleGastos.API"
+        ],
+        "description": "Cadastra uma nova pessoa no sistema.",
+        "operationId": "CriarPessoa",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Pessoa"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/pessoas/{id}": {
+      "delete": {
+        "tags": [
+          "ControleGastos.API"
+        ],
+        "description": "Remove uma pessoa do sistema e deleta todas as suas transações em cascata.",
+        "operationId": "DeletarPessoa",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/pessoas/totais": {
+      "get": {
+        "tags": [
+          "ControleGastos.API"
+        ],
+        "description": "Retorna o balanço financeiro individual com o total de receitas, despesas e saldo de cada pessoa.",
+        "operationId": "ConsultarTotais",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/transacoes": {
+      "get": {
+        "tags": [
+          "ControleGastos.API"
+        ],
+        "description": "Lista todas as transações cadastradas.",
+        "operationId": "ListarTransacoes",
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ControleGastos.API"
+        ],
+        "description": "Cadastra uma nova transação validando a idade e a existência da pessoa informada.",
+        "operationId": "CriarTransacao",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Transacao"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Pessoa": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
+          "nome": {
+            "type": "string"
+          },
+          "idade": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          }
+        }
+      },
+      "Transacao": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
+          "descricao": {
+            "type": "string"
+          },
+          "valor": {
+            "pattern": "^-?(?:0|[1-9]\\d*)(?:\\.\\d+)?$",
+            "type": [
+              "number",
+              "string"
+            ],
+            "format": "double"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "pessoaId": {
+            "pattern": "^-?(?:0|[1-9]\\d*)$",
+            "type": [
+              "integer",
+              "string"
+            ],
+            "format": "int32"
+          },
+          "pessoa": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/Pessoa"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "ControleGastos.API"
+    }
+  ]
+}

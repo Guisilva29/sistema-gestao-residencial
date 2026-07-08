@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.JavaScript/1.0.783651-preview">
+  <PropertyGroup>
+    <StartupCommand>npm run dev</StartupCommand>
+    <JavaScriptTestRoot>src\</JavaScriptTestRoot>
+    <JavaScriptTestFramework>Jest</JavaScriptTestFramework>
+    <!-- Configura para abrir no navegador automaticamente -->
+    <ShouldRunWebProjectToLaunchWebServer>true</ShouldRunWebProjectToLaunchWebServer>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,51 @@
+@hostname = localhost
+@port = 7230
+@host = https://{{hostname}}:{{port}}
+
+### Listar Pessoas
+GET {{host}}/pessoas
+Accept: application/json
+
+###
+
+### Criar uma Pessoa Nova
+POST {{host}}/pessoas
+Content-Type: application/json
+
+{
+  "nome": "Ana",
+  "idade": 15
+}
+
+###
+
+### Listar Transações
+GET {{host}}/transacoes
+Accept: application/json
+
+###
+
+### Testar Regra: Menor de Idade com Receita (Deve dar Erro 400)
+# Para este teste funcionar, crie primeiro uma pessoa com menos de 18 anos usando o POST lá de cima!
+POST {{host}}/transacoes
+Content-Type: application/json
+
+{
+  "descricao": "Mesada do Tio",
+  "valor": 50.00,
+  "tipo": "receita",
+  "pessoaId": 2
+}
+
+###
+
+### Testar Cadastro Correto de Despesa
+POST {{host}}/transacoes
+Content-Type: application/json
+
+{
+  "descricao": "Conta de Internet",
+  "valor": 120.00,
+  "tipo": "despesa",
+  "pessoaId": 1
+}

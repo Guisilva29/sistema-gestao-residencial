@@ -1,0 +1,9 @@
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
+node_modules/
+dist/
+.env.local
+.DS_Store
